@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<head>
+
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<meta name="author" content="SemiColonWeb" />
+
+	<!-- Stylesheets
+	============================================= -->
+	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700|Chewy&display=swap" rel="stylesheet" type="text/css" />
+	<link rel="stylesheet" href="css/bootstrap.css" type="text/css" />
+	<link rel="stylesheet" href="style.css" type="text/css" />
+	<link rel="stylesheet" href="css/dark.css" type="text/css" />
+
+	<!-- Pet Demo Specific Stylesheet -->
+	<link rel="stylesheet" href="demos/pet/pet.css" type="text/css" />
+	<link rel="stylesheet" href="demos/pet/css/fonts.css" type="text/css" />
+
+	<link rel="stylesheet" href="css/font-icons.css" type="text/css" />
+	<link rel="stylesheet" href="css/animate.css" type="text/css" />
+	<link rel="stylesheet" href="css/magnific-popup.css" type="text/css" />
+
+	<link rel="stylesheet" href="css/custom.css" type="text/css" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<link rel="stylesheet" href="css/colors.php?color=f0a540" type="text/css" />
+
+	<!-- Document Title
+	============================================= -->
+	<title>WINDSOUL</title>
+
+</head>
+<style type="text/css">
+
+
+
+
+
+
+
+
+    .cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px #132a3b0b;
+}
+
+.card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+.cardbody {
+    padding: 25px;
+}
+
+.cardbody p {
+    color: #61717c;
+    font-size: 15px;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #1677a8;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.textlink {
+    color: #1677a8;
+    font-weight: 700;
+    text-decoration: none;
+}
+.card img {
+    display: block;
+    width: 99%;
+    height: 290px;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 15px;
+}
+
+
+
+#nosotros {
+    padding: 105px 0;
+    background: #ffffff;
+}
+
+#nosotros .split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+/* CONTENEDOR DE IMÁGENES */
+
+#nosotros .photo-stack {
+    position: relative;
+    width: 100%;
+    max-width: 520px;
+    height: 470px;
+    min-height: 470px;
+}
+
+/* IMAGEN PRINCIPAL */
+
+#nosotros .photo-main {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+    width: 90%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 26px;
+}
+
+/* IMAGEN SECUNDARIA */
+
+#nosotros .photo-small {
+    position: absolute;
+    right: 0;
+    top: 300px;
+    left: 400px;
+    bottom: 0;
+    width: 46%;
+    height: 220px;
+    object-fit: cover;
+    border: 8px solid #ffffff;
+    border-radius: 24px;
+}
+
+/* FRASE FLOTANTE */
+
+#nosotros .floating-note {
+    position: absolute;
+    left: 150px;
+    bottom: 25px;
+    max-width: 190px;
+    padding: 18px 20px;
+    border-radius: 16px;
+    background: #c7ef76;
+    color: #0b1c2c;
+    font-family: Manrope, sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+/* CONTENIDO DE TEXTO */
+
+#nosotros .copy {
+    width: 100%;
+    max-width: 510px;
+}
+
+#nosotros .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    color: #1677a8;
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+}
+
+#nosotros h2 {
+    margin: 0 0 22px;
+    color: #0b1c2c;
+    font-family: Manrope, sans-serif;
+    font-size: clamp(2.1rem, 3.5vw, 3rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -0.04em;
+}
+
+#nosotros .copy p {
+    margin-bottom: 18px;
+    color: #61717c;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.96rem;
+    line-height: 1.7;
+}
+
+/* LISTA */
+
+#nosotros .checklist {
+    padding: 0;
+    margin: 24px 0;
+    list-style: none;
+}
+
+#nosotros .checklist li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #dce3e4;
+    color: #0b1c2c;
+    font-size: 0.92rem;
+}
+
+#nosotros .checklist li::before {
+    content: '↗';
+    color: #1677a8;
+    font-weight: 800;
+}
+
+/* BOTÓN */
+
+#nosotros .btn {
+    display: inline-flex;
+    margin-top: 8px;
+    padding: 14px 22px;
+    border-radius: 999px;
+    background:navy;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+@media (max-width: 460px) {
+    #nosotros {
+        padding: 75px 0;
+    }
+
+    #nosotros .photo-stack {
+        height: 340px;
+        min-height: 340px;
+    }
+
+    #nosotros .photo-main {
+        height: 280px;
+    }
+
+    #nosotros .photo-small {
+        height: 160px;
+    }
+
+    #nosotros h2 {
+        font-size: 2rem;
+    }
+}
+
+
+
+
+
+
+/* ===== GALERÍA - DISTRIBUCIÓN ORIGINAL ===== */
+
+#galeria .gallery {
+    display: grid;
+    grid-template-columns: 1.2fr .8fr .8fr;
+    grid-template-rows: 190px 190px;
+    gap: 14px;
+    width: 100%;
+}
+
+#galeria .gallery a {
+    display: block;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+    min-width: 0;
+    height: 100%;
+}
+
+#galeria .gallery a:first-child {
+    grid-row: span 2;
+}
+
+
+#galeria .section-head p {
+   margin-left: 900px;
+   margin-top: 60px ;
+    font-family: 'Poppins', sans-serif !important;
+    color: #ffffff !important;
+    font-size: 15px;
+   
+    line-height: 1.8;
+    max-width: 430px;
+
+}
+
+#galeria .gallery img,
+#galeria .gallery video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+#galeria .gallery a:hover img,
+#galeria .gallery a:hover video {
+    transform: scale(1.05);
+}
+
+#galeria .gallery label {
+    position: absolute;
+    left: 15px;
+    bottom: 15px;
+    background: #0b1c2cbd;
+    color: white;
+    padding: 7px 12px;
+    border-radius: 99px;
+    font-size: .75rem;
+}
+
+
+
+
+/* =================================
+   SECCIÓN DE SEGURIDAD - WINDSOUL
+================================= */
+
+#seguridad {
+    background: #0b1c2c;
+    color: #ffffff;
+    padding: 100px 0;
+}
+
+/* ENCABEZADO */
+
+#seguridad .safety-header {
+    max-width: 750px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+#seguridad .safety-eyebrow {
+    display: inline-block;
+    color: #b7ff32;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+#seguridad .safety-header h2 {
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 0 0 20px;
+}
+
+#seguridad .safety-header h2 span {
+    color: #b7ff32;
+    display: block;
+}
+
+#seguridad .safety-header p {
+    color: #c4d0da;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 620px;
+    margin: 0 auto;
+}
+
+/* CUADRÍCULA */
+
+#seguridad .safety-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+/* TARJETAS */
+
+#seguridad .safety-card {
+    position: relative;
+    background: #122b40;
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 30px 24px;
+    min-height: 270px;
+    transition: transform .3s ease,
+                border-color .3s ease,
+                background .3s ease;
+}
+
+#seguridad .safety-card:hover {
+    transform: translateY(-7px);
+    border-color: #b7ff32;
+    background: #17364d;
+}
+
+/* NÚMEROS */
+
+#seguridad .safety-number {
+    position: absolute;
+    top: 22px;
+    right: 22px;
+    color: rgba(255,255,255,0.25);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* ICONOS */
+
+#seguridad .safety-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(183,255,50,0.10);
+    color: #b7ff32;
+    border-radius: 15px;
+    font-size: 25px;
+    margin-bottom: 27px;
+}
+
+/* TÍTULOS Y TEXTOS */
+
+#seguridad .safety-card h3 {
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 0 0 13px;
+}
+
+#seguridad .safety-card p {
+    color: #b8c7d1;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* MENSAJE INFERIOR */
+
+#seguridad .safety-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    margin-top: 35px;
+    padding: 30px 35px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 18px;
+}
+
+#seguridad .safety-bottom h3 {
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    margin: 0 0 8px;
+}
+
+#seguridad .safety-bottom p {
+    color: #b8c7d1;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* BOTÓN */
+
+#seguridad .safety-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 22px;
+    background: #b7ff32;
+    color: #0b1c2c;
+    border-radius: 50px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: .3s ease;
+}
+
+#seguridad .safety-button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+    #seguridad .safety-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+    #seguridad {
+        padding: 70px 0;
+    }
+
+    #seguridad .safety-header {
+        margin-bottom: 35px;
+    }
+
+    #seguridad .safety-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    #seguridad .safety-card {
+        min-height: auto;
+        padding: 25px;
+    }
+
+    #seguridad .safety-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+    }
+}
+
+
+.parallax {
+    background-image: url('paisa.jpeg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 400px;
+}
+
+
+
+
+/* ===== FOOTER WINDSOUL ===== */
+
+#footer.wind-footer {
+    background: #0b1c2c;
+    color: #ffffff;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.wind-footer .footer-widgets-wrap {
+    padding-top: 65px;
+    padding-bottom: 45px;
+}
+
+.wind-footer .windsoul-logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff;
+    margin-bottom: 22px;
+}
+
+.wind-footer .windsoul-logo span {
+    color: #b7ff32;
+}
+
+.wind-footer p {
+    color: #aebdc9;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.wind-footer .windsoul-location {
+    margin-top: 25px;
+}
+
+.wind-footer h4 {
+    color: #ffffff;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.wind-footer .widget_links ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.wind-footer .widget_links ul li {
+    padding: 7px 0;
+    border: none;
+}
+
+.wind-footer .widget_links ul li a {
+    color: #aebdc9;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.wind-footer .widget_links ul li a:hover {
+    color: #b7ff32;
+    padding-left: 5px;
+}
+
+.wind-footer .windsoul-footer-button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 13px 20px;
+    border-radius: 50px;
+    background: #b7ff32;
+    color: #0b1c2c;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.wind-footer .windsoul-footer-button:hover {
+    background: #ffffff;
+    color: #0b1c2c;
+    transform: translateY(-3px);
+}
+
+.wind-footer #copyrights {
+    background: #081725;
+    padding: 22px 0;
+    color: #aebdc9;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+}
+
+.wind-footer #copyrights strong {
+    color: #ffffff;
+}
+
+.wind-footer .windsoul-footer-message {
+    color: #b7ff32;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+@media (max-width: 767px) {
+    .wind-footer .footer-widgets-wrap {
+        padding-top: 45px;
+        padding-bottom: 25px;
+    }
+
+    .wind-footer .widget {
+        margin-bottom: 15px;
+    }
+}
+
+</style>
+<body class="stretched">
+
+	<!-- Document Wrapper
+	============================================= -->
+	<div id="wrapper" class="clearfix">
+
+		<!-- Header
+		============================================= -->
+		<header id="header" class="transparent-header dark" data-sticky-class="not-dark">
+			<div id="header-wrap">
+				<div class="container">
+					<div class="header-row">
+
+						<!-- Logo
+						============================================= -->
+						<div id="logo">
+							<a href="index.html" class="standard-logo" data-dark-logo="logo2-dark.png">
+                                <img src="logo2.png" id="logo"></a>
+							<a href="index.html" class="retina-logo" data-dark-logo="logo2-dark@2x.png">
+                                <img src="logo@2x.png" alt="Canvas Logo"></a>
+						</div><!-- #logo end -->
+
+						<div id="primary-menu-trigger">
+							<svg class="svg-trigger" viewBox="0 0 100 100"><path d="m 30,33 h 40 c 3.722839,0 7.5,3.126468 7.5,8.578427 0,5.451959 -2.727029,8.421573 -7.5,8.421573 h -20"></path><path d="m 30,50 h 40"></path><path d="m 70,67 h -40 c 0,0 -7.5,-0.802118 -7.5,-8.365747 0,-7.563629 7.5,-8.634253 7.5,-8.634253 h 20"></path></svg>
+						</div>
+
+						<!-- Primary Navigation
+						============================================= -->
+						
+<nav class="primary-menu not-dark">
+
+    <ul class="menu-container">
+
+        <li class="menu-item">
+            <a class="menu-link" href="#experiencias">
+                <div>Experiencias</div>
+            </a>
+        </li>
+
+        <li class="menu-item">
+            <a class="menu-link" href="#galeria">
+                <div>Galería</div>
+            </a>
+        </li>
+
+        <li class="menu-item">
+            <a class="menu-link" href="#nosotros">
+                <div>Aprende</div>
+            </a>
+        </li>
+
+        <li class="menu-item">
+            <a class="menu-link" href="#seguridad">
+                <div>Equipos</div>
+            </a>
+        </li>
+
+        <li class="menu-item">
+            <a class="menu-link" href="#seguridad">
+                <div>Seguridad</div>
+            </a>
+        </li>
+
+        <li class="menu-item">
+            <a class="menu-link"href="https://wa.me/573008728628?text=Hola%2C%20WINDSOUL.%20Quiero%20reservar%20un%20vuelo%20en%20parapente%20en%20Jeric%C3%B3." target="_blank"
+   rel="noopener noreferrer">
+
+                <div style="display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:999px;color:navy;font-weight:700;font-size:18px;background-color:#C7EF76;">
+                    Quiero volar
+                </div>
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+ <!-- #primary-menu end -->
+
+					</div>
+				</div>
+			</div>
+			<div class="header-wrap-clone"></div>
+		</header><!-- #header end -->
+
+		<!-- Slider
+		============================================= -->
+		<section id="inicio" class="slider-element min-vh-60 min-vh-md-100 include-header" style="background: url('fondo.jpeg') center right no-repeat; background-size: cover;">
+			<div class="slider-inner">
+
+				<div class="vertical-middle">
+					<div class="container py-5">
+						<div class="emphasis-title dark m-0">
+
+							<h1 style="font-size: 80px; line-height: 1.4; font-weight: 600; text-shadow: 1px 1px 1px rgba(0,0,0,0.5);">Hay otra forma<br>de tocar el cielo</h1><br>
+							<p class="fw-light d-none d-md-block" style="font-size: 20px; opacity:;">El parapentismo es más que volar: es sentir el viento, descubrir <br>nuevos paisajes y mirar el mundo desde otra perspectiva.</p>
+							<a href="#experiencias" class="button button-large button-rounded ms-0" style="background-color: #C7EF76;color: black; font-size: 16px;display: inline-flex;align-items: center;justify-content: center;padding: 14px 22px;border: 1px solid white;border-radius: 999px;color: black;text-decoration: none;font-weight: 700;">Explora el mundo del vuelo</a>
+
+                               <a href="#galeria" class="leftmargin-sm" 
+                               style="display: inline-flex;align-items: center;justify-content: center;padding: 14px 22px;border: 1px solid white;border-radius: 999px;color: white;text-decoration: none;font-weight: 700;font-size: 16px;">Ver fotografias</a>
+
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</section>
+
+		<!-- Content
+		============================================= -->
+		<section id="content">
+			<div class="content-wrap pt-0 clearfix">
+
+				<div class="section m-0 clearfix" id="experiencias" style="background-color: #eef2f5;">
+					<div class="container clearfix">
+
+						<div class="heading-block center border-bottom-0 bottommargin topmargin-sm mx-auto" style="max-width: 640px">
+							<h1>Una pasión.<br>Muchas maneras de vivirla.</h1>
+							<span>Hay experiencias que se cuentan y otras que simplemente hay que vivir. Atrévete a descubrir el mundo desde el aire</span>
+						</div>
+
+						<div class="cards">
+
+            <!-- TARJETA 1 -->
+            <article class="card">
+
+                <img src="tandem.jpg" alt="Vuelos en parapente">
+
+                <div class="cardbody">
+
+                    <span class="tag">Primera experiencia</span>
+
+                    <h3>Vuelos tándem</h3>
+
+                    <p>
+                        Descubre la sensación de volar acompañado
+                        de un piloto calificado y disfruta del
+                        paisaje desde el aire.
+                    </p>
+
+                    <a class="textlink" href="https://wa.me/573008728628?text=Hola%2C%20WINDSOUL.%20Quiero%20informaci%C3%B3n%20sobre%20los%20vuelos%20t%C3%A1ndem%20y%20sus%20precios."
+   target="_blank" rel="noopener noreferrer">
+                        Quiero conocer más ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- TARJETA 2 -->
+            <article class="card">
+
+                <img src="apre.jpeg" alt="Formación de parapente">
+
+                <div class="cardbody">
+
+                    <span class="tag">Aprendizaje</span>
+
+                    <h3>Formación de pilotos</h3>
+
+                    <p>
+                        Conoce las bases del parapentismo,
+                        el equipo, la meteorología y la
+                        importancia de una buena formación.
+                    </p>
+
+                    <a class="textlink" href="#nosotros">
+                        Conoce lo esencial ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- TARJETA 3 -->
+            <article class="card">
+
+                <img src="comunidad.jpg" alt="Comunidad de parapentismo">
+
+                <div class="cardbody">
+
+                    <span class="tag">Cultura de vuelo</span>
+
+                    <h3>Comunidad y aventura</h3>
+
+                    <p>
+                        Comparte experiencias, descubre nuevos
+                        lugares de vuelo y conecta con personas
+                        que sienten la misma pasión por volar.
+                    </p>
+
+                    <a class="textlink" href="#galeria">
+                        Ver momentos de vuelo ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="nosotros" style="background:#fff">
+
+    <div class="wrap split">
+        <div class="photo-stack">
+            <img alt="Parapente sobre cordillera" class="photo-main" loading="lazy" src="https://images.pexels.com/photos/37514526/pexels-photo-37514526.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200"/>
+                <img alt="Parapente entre montañas" class="photo-small" loading="lazy" src="https://images.pexels.com/photos/6147968/pexels-photo-6147968.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=700"/>
+            <div class="floating-note">
+                El cielo no es el límite. Es el comienzo.
+            </div>
+        </div>
+
+                <div class="copy">
+                    <div class="eyebrow">
+                        Más que un deporte
+                    </div>
+
+                <h2>
+                    Libertad que se siente. Respeto que se aprende.
+                </h2>
+
+                <p>
+                El parapentismo combina naturaleza, técnica, paciencia y toma de decisiones. Cada vuelo empieza mucho antes del despegue: conociendo el clima, revisando el equipo y entendiendo las condiciones del lugar.
+                </p>
+
+                <p>
+                 Queremos acercar esta pasión a más personas, compartir información útil y celebrar los paisajes que hacen del vuelo libre una experiencia inolvidable.
+                </p>
+
+                <ul class="checklist">
+                    <li>Conoce el equipo y sus cuidados</li>
+                    <li>Aprende sobre viento y meteorología</li>
+                    <li>Descubre lugares y comunidades de vuelo</li>
+                    <li>Promueve una cultura de vuelo responsable</li>
+                </ul>
+
+                <a class="btn" href="#seguridad">
+                Volar con responsabilidad &nearrow;
+                </a>
+                </div>
+    </div>
+</section>
+				
+
+<section class="section darksection" id="galeria">
+    <div class="wrap"style="background: #0b1c2c; height:900px;">
+
+        <div class="section-head" >
+            <div>
+                <div class="eyebrow" style="color: limegreen;">
+                    Momentos en el aire
+                </div>
+                <h1 style="color: #ffffff !important;">
+                    El mundo se ve distinto
+                    <br>
+                    desde arriba.
+                </h1>
+            </div>
+
+            <p>
+                Cada vuelo tiene una historia. Descubre nuestros
+                momentos, experiencias y aventuras en el mundo
+                del parapentismo.
+            </p>
+        </div>
+
+        <div class="gallery">
+
+            <!-- VIDEO -->
+            <a href="aventura.mp4" target="_blank">
+                <video autoplay muted loop playsinline>
+                    <source src="aventura.mp4" type="video/mp4">
+                </video>
+                <label>Una aventura en el aire</label>
+            </a>
+
+            <!-- IMAGEN 1 -->
+            <a href="preparacion.jpeg" target="_blank">
+                <img src="preparacion.jpeg" alt="Preparación del vuelo">
+                <label>Preparación</label>
+            </a>
+
+            <!-- IMAGEN 2 -->
+            <a href="vuelo.jpeg" target="_blank">
+                <img src="vuelo.jpeg" alt="Experiencia de vuelo">
+                <label>Experiencia de vuelo</label>
+            </a>
+
+            <!-- IMAGEN 3 -->
+            <a href="monta.jpg" target="_blank">
+                <img src="monta.jpg" alt="Vuelo sobre montañas">
+                <label>Montañas</label>
+            </a>
+
+            <!-- IMAGEN 4 -->
+            <a href="natu.jpg" target="_blank">
+                <img src="natu.jpg" alt="Naturaleza">
+                <label>Naturaleza</label>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+
+				
+					
+
+				
+<!-- ===== SECCIÓN DE SEGURIDAD ===== -->
+<section class="section safety-section" id="seguridad">
+    <div class="wrap">
+
+        <!-- ENCABEZADO -->
+        <div class="safety-header">
+            <span class="safety-eyebrow">Vuela con confianza</span>
+
+            <h2>
+                La seguridad es parte
+                <span>de cada aventura.</span>
+            </h2>
+
+            <p>
+                Disfrutar del parapentismo también significa
+                prepararse, conocer las condiciones del vuelo
+                y contar con el acompañamiento adecuado.
+            </p>
+        </div>
+
+        <!-- CONTENIDO -->
+        <div class="safety-grid">
+
+            <!-- BLOQUE 1 -->
+            <article class="safety-card">
+                <div class="safety-number">01</div>
+
+                <div class="safety-icon">✈</div>
+
+                <h3>Acompañamiento del piloto</h3>
+
+                <p>
+                    Recibe orientación durante la experiencia
+                    y conoce cada paso antes de comenzar tu vuelo.
+                </p>
+            </article>
+
+            <!-- BLOQUE 2 -->
+            <article class="safety-card">
+                <div class="safety-number">02</div>
+
+                <div class="safety-icon">⌁</div>
+
+                <h3>Equipo de vuelo</h3>
+
+                <p>
+                    El equipo debe ser adecuado para la actividad
+                    y revisado antes de cada vuelo.
+                </p>
+            </article>
+
+            <!-- BLOQUE 3 -->
+            <article class="safety-card">
+                <div class="safety-number">03</div>
+
+                <div class="safety-icon">☁</div>
+
+                <h3>Condiciones climáticas</h3>
+
+                <p>
+                    El viento y las condiciones meteorológicas
+                    son fundamentales para decidir si es
+                    apropiado realizar un vuelo.
+                </p>
+            </article>
+
+            <!-- BLOQUE 4 -->
+            <article class="safety-card">
+                <div class="safety-number">04</div>
+
+                <div class="safety-icon">✓</div>
+
+                <h3>Preparación previa</h3>
+
+                <p>
+                    Conoce las instrucciones, las posiciones
+                    y las recomendaciones necesarias antes
+                    de iniciar la experiencia.
+                </p>
+            </article>
+
+        </div>
+
+        <!-- MENSAJE FINAL -->
+        <div class="safety-bottom">
+            <div>
+                <h3>La aventura se disfruta mejor cuando vuelas preparado.</h3>
+                <p>
+                    Resuelve tus dudas y conoce más sobre nuestras experiencias.
+                </p>
+            </div>
+
+            <a href="#experiencias" class="safety-button">
+                Conoce más <span>→</span>
+            </a>
+        </div>
+
+    </div>
+</section>
+
+
+				<div class="section dark parallax m-0" >
+					<div class="container center clearfix">
+						<div class="row clearfix">
+							<div class="col-lg-6">
+								<div class="heading-block border-bottom-0 mb-0">
+									<div class="before-heading text-lowercase ls1" style="color: #FFF; font-style: normal;">ROMPE TUS LÍMITES</div>
+									<h3 class="nott font-secondary fw-normal" style="font-size: 32px;">No necesitas alas para descubrir lo increíble que se siente volar.</h3>
+									<a  href="https://wa.me/573008728628?text=Hola%2C%20WINDSOUL.%20Estoy%20interesado%20en%20vivir%20la%20experiencia%20de%20volar%20en%20parapente."
+                                        class="button button-large button-circle button-border button-white button-light topmargin-sm ms-0"
+                                        target="_blank"
+                                            rel="noopener noreferrer">ATRÉVETE A VOLAR</a>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="container topmargin-lg clearfix">
+					<div class="heading-block center border-bottom-0 mx-auto" style="max-width: 640px">
+						<h3 class="nott font-secondary fw-normal" style="font-size: 36px;">Descubre el mundo del parapente</h3>
+						<span> Mucho más que volar: una experiencia de libertad,
+                            aventura y conexión con la naturaleza.</span>
+					</div>
+					<div class="row contact-properties clearfix">
+						<div class="col-md-4">
+							<a href="https://wa.me/573008728628?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20mi%20primer%20vuelo." style="background: url('mi.jpeg') no-repeat center center; background-size: cover;">
+								<div class="vertical-middle dark center">
+									<div class="heading-block m-0 border-0">
+										<h3 class="text-capitalize fw-normal font-secondary">Vive tu primer vuelo</h3>
+										<span style="margin-top: 100px; font-size: 17px; font-weight: 500;">
+											Atrévete a descubrir<br>
+                            la increíble sensación de volar.
+										</span>
+									</div>
+								</div>
+							</a>
+						</div>
+
+
+						<div class="col-md-4">
+							<a href="#nosotros" style="background: url('aprendiendo.jpg') no-repeat center center; background-size: cover;">
+								<div class="vertical-middle dark center">
+									<div class="heading-block m-0 border-0">
+										<h3 class="text-capitalize fw-normal font-secondary">Conoce el parapentismo</h3>
+										<span style="margin-top: 100px; font-size: 17px; font-weight: 500;">
+											Conoce el deporte,<br>
+                            sus equipos y sus secretos.
+										</span>
+									</div>
+								</div>
+							</a>
+						</div>
+						<div class="col-md-4">
+							<a href="https://wa.me/573008728628?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20volar%20en%20Jeric%C3%B3." style="background: url('jeri.jpeg') no-repeat center center; background-size: cover;">
+								<div class="vertical-middle dark center">
+									<div class="heading-block m-0 border-0">
+										<h3 class="text-capitalize fw-normal font-secondary">Vuela en Jerico</h3>
+										<span style="margin-top: 100px; font-size: 17px; font-weight: 500;">
+											Contempla las montañas<br>
+                            desde una perspectiva diferente.
+										</span>
+									</div>
+								</div>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+        <!-- #content end -->
+
+		
+<!-- FOOTER WINDSOUL -->
+<footer id="footer" class="dark wind-footer">
+
+    <div class="container clearfix">
+        <div class="footer-widgets-wrap">
+
+            <div class="row col-mb-50">
+
+                <!-- COLUMNA 1: MARCA -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="widget clearfix">
+
+                        <h2 class="windsoul-logo">WINDSOUL<span>.</span></h2>
+
+                        <p>
+                            Descubre la libertad de volar y contempla
+                            el mundo desde una perspectiva diferente.
+                            Vive nuevas experiencias en el cielo de Jericó.
+                        </p>
+
+                        <p class="windsoul-location">
+                            <strong>Ubicación:</strong><br>
+                            Jericó, Antioquia, Colombia.
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- COLUMNA 2: EXPLORA -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="widget widget_links clearfix">
+
+                        <h4>Explora</h4>
+
+                        <ul>
+                            <li><a href="#inicio">Inicio</a></li>
+                            <li><a href="#nosotros">Nuestra pasión</a></li>
+                            <li><a href="#experiencias">Experiencias</a></li>
+                            <li><a href="#galeria">Galería</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <!-- COLUMNA 3: CONOCE MÁS -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="widget widget_links clearfix">
+
+                        <h4>Conoce más</h4>
+
+                        <ul>
+                            <li><a href="#seguridad">Seguridad</a></li>
+                            <li><a href="#experiencias">Nuestros vuelos</a></li>
+                            <li><a href="#galeria">Momentos en el aire</a></li>
+                            <li><a href="#contacto">Vive la experiencia</a></li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <!-- COLUMNA 4: CONTACTO -->
+                <div class="col-sm-6 col-lg-3">
+                    <div class="widget clearfix">
+
+                        <h4>¿Listo para volar?</h4>
+
+                        <p>
+                            Tu próxima aventura puede comenzar
+                            con una conversación.
+                        </p>
+
+                        <a href="https://wa.me/573008728628?text=Hola%2C%20WINDSOUL.%20Me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20para%20planear%20mi%20vuelo."
+   class="windsoul-footer-button"
+   target="_blank"
+   rel="noopener noreferrer" class="windsoul-footer-button">
+                            Hablemos de tu vuelo →
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+    <!-- LÍNEA DIVISORIA -->
+    <div class="line m-0"></div>
+
+    <!-- COPYRIGHT -->
+    <div id="copyrights">
+        <div class="container">
+
+            <div class="row justify-content-between align-items-center col-mb-30">
+
+                <div class="col-12 col-lg-auto text-center text-lg-start">
+                    © 2026 <strong>Windsoul</strong>.
+                    Todos los derechos reservados.
+                </div>
+
+                <div class="col-12 col-lg-auto text-center text-lg-end">
+                    <span class="windsoul-footer-message">
+                        Vive la libertad. Atrévete a volar.
+                    </span>
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</footer>
+<!-- FIN FOOTER WINDSOUL -->
+
+
+</body>
+</html>
